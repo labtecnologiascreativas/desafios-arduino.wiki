@@ -40,3 +40,7 @@ El Bluetooth Special Interest Group (SIG), una asociación comercial formada por
 
 La tecnología inalámbrica Bluetooth es una tecnología de ondas de radio de corto alcance (2.4 gigahertzios de frecuencia) cuyo objetivo es el simplificar las comunicaciones entre dispositivos informáticos, como ordenadores móviles, teléfonos móviles, otros dispositivos de mano y entre estos dispositivos e Internet. También pretende simplificar la sincronización de datos entre los dispositivos y otros ordenadores. 
 El nombre viene de Harald Bluetooth, un Vikingo y rey de Dinamarca a de los años 940 a 981, fue reconocido por su capacidad de ayudar a la gente a comunicarse. Durante su reinado unió Dinamarca y Noruega.
+
+## Display
+
+Se llama visualizador, display en inglés, a un dispositivo de ciertos aparatos electrónicos que permite mostrar información al usuario de manera visual o táctil. 
