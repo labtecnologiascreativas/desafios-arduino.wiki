@@ -26,3 +26,7 @@ El IDE, o *Entorno de Desarrollo Integrado*, de Arduino es una aplicación infor
 Los programas creados en la IDE de Arduino son llamados *sketchs*. Además del editor de texto para crear los programas, la IDE nos proporciona herramientas para verificar errores, grabar los programas en la placa, añadir librerías, monitor serial, etc.
 
 [+info (en Inglés)](https://www.arduino.cc/en/Guide/Environment)
+
+## Baudio
+
+Unidad de medida de la velocidad de transmisión de señales que se expresa en símbolos por segundo.
